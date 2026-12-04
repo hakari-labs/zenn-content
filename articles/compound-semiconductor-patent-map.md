@@ -296,4 +296,4 @@ LLM（Claude Opus 5.5）に「会社の特許を引く」「特許の要約と�
 - LLMによる読み取りの確認：[`eval/need_attach50_read.md`](https://github.com/hakari-labs/materials-map/blob/main/eval/need_attach50_read.md)（項目の付け方）と[`eval/rule6_ga2o3_v18_60_read.md`](https://github.com/hakari-labs/materials-map/blob/main/eval/rule6_ga2o3_v18_60_read.md)（Ga₂O₃の拾い方）
 - ページの仕様：[`docs/screen_spec.md`](https://github.com/hakari-labs/materials-map/blob/main/docs/screen_spec.md)
 
-これまでの3本は、設備保全の質問応答を題材にした連載です。[AIの答えの間違いを4つに分けて測った話](https://zenn.dev/hakari_labs/articles/maintenance-rag-hallucination-4types)、[採点役のLLMに、止める権限を渡してよいかの話](https://zenn.dev/hakari_labs/articles/llm-judge-authority-receipts)、[やり直しに払った金額を出す話](https://zenn.dev/hakari_labs/articles/llm-cost-receipts-drift-watch)もあわせて読めます。
+これまでの3本は、設備保全の質問応答を題材にした連載です。[英語マニュアルの該当ページを10問中9問で出せた話](https://zenn.dev/hakari_labs/articles/maintenance-rag-hallucination-4types)、[採点役のLLMに、止める権限を渡してよいかの話](https://zenn.dev/hakari_labs/articles/llm-judge-authority-receipts)、[やり直しに払った金額を出す話](https://zenn.dev/hakari_labs/articles/llm-cost-receipts-drift-watch)もあわせて読めます。
